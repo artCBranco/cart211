@@ -13,13 +13,14 @@ html {
 body {
     color: black;
     background-color: whitesmoke;
+    width: 100%;
 }
 
 
 
 /* The header (h1, nav)*/
 Header {
-    width: 100%;
+    width: inherit;
     position: fixed;
     top: 0;
 }
@@ -54,6 +55,7 @@ a:hover {
 /* The entire webpage*/
 #wrapper {
     margin: -40px auto;
+    width: inherit;
     /* TODO remove the minus here and fix the issue. */
 }
 
@@ -65,13 +67,14 @@ a:hover {
 
 /* Separate Sections */
 .section {
-    width: 92%;
+    width: inherit;
     margin-top: 8rem;
     margin-bottom: 4rem;
 }
 
 /* FEED > Landing */
 #landing {
+    width: inherit;
     float: left;
     width: 50%
 }
@@ -133,16 +136,16 @@ footer {
 
 /* The entire footer*/
 #foot-wrapper {
-    display: flex;
+    width: inherit;
+    display: inline-flex;
     justify-content: space-between;
     align-items: center;
 }
 
 /* Left Group */
 #foot-left {
-    display: flex;
-
-    width: 30%
+    width: 60%;
+    display: block;
 }
 
 /* Right Group */
