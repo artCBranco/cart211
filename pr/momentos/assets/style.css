@@ -16,8 +16,6 @@ body {
     width: 100%;
 }
 
-
-
 /* The header (h1, nav)*/
 Header {
     width: inherit;
@@ -54,7 +52,7 @@ a:hover {
 
 /* The entire webpage*/
 #wrapper {
-    margin: -40px auto;
+    margin: 7.5 auto;
     width: inherit;
     /* TODO remove the minus here and fix the issue. */
 }
@@ -76,9 +74,17 @@ a:hover {
 #landing {
     width: inherit;
     float: left;
-    width: 50%
+    width: 50%;
 }
 
+#chapeau {
+
+    text-align: center;
+    padding-top: 9rem;
+    padding-bottom: 7.5rem;
+    padding-left: 5rem;
+
+}
 
 
 /* Everything about the Text */
@@ -103,17 +109,15 @@ h2 {
 }
 
 h3 {
-    font-size: 2.5rem;
-    font-weight: 100;
+    font-size: 1.5rem;
+    font-weight: 600;
 }
 
 strong {
-    margin: 2% auto;
+    margin: 1% auto;
     font-size: 2.5rem;
     font-weight: 100;
-    line-height: 4rem;
-
-
+    line-height: 2.5rem;
 }
 
 p {
@@ -220,19 +224,26 @@ img {
 
 
 
-/*
+@media (max-width:1200px) {
 
-@media (max-width:1500px) {
+    /* The entire footer*/
+    #foot-wrapper {
+        width: inherit;
 
-    /* Image grid
-    .image-container {
-        margin: 10% auto;
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 30px;
+        display: block;
+
+
+    }
+
+    /* Left Group */
+    #foot-left {
+        width: 50%;
+        align-content: center;
+
     }
 }
 
+/*
 @media (max-width:767px) {
 
     /* Image grid
