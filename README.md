@@ -33,19 +33,19 @@ for the course CART211.
 ---
 ### Prototypes:
 
- |HTML||Introduction to HTML|
+ |HTML|Introduction to HTML||
  |---------|-----------------------|-----------------------------------|
  |[View Online](https://artcbranco.github.io/cart211/pr/html-intro)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/html-intro)|Video / Screenshot of this project:
   
  <img src="./assets/images/html-intro.gif" alt="Introduction to HTML" width="500"/>
   
- |CSS||Ocean Vuong|
+ |CSS|Ocean Vuong||
  |---------|-----------------------|-----------------------------------|
  |[View Online](https://artcbranco.github.io/cart211/pr/ocean-vuong)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/ocean-vuong)|Video / Screenshot of this project:
   
  <img src="./assets/images/ocean-vuong.gif" alt="Ocean Vuong" width="500"/>
   
- |GRIDS||Humans of New York|
+ |CSS & GRIDS|Humans of New York||
  |---------|-----------------------|-----------------------------------|
  |[View Online](https://artcbranco.github.io/cart211/pr/human-nyc)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/human-nyc)|Video / Screenshot of this project:
   
