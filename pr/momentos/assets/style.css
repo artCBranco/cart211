@@ -48,19 +48,11 @@ a:hover {
     margin-left: 4rem;
 }
 
-
-
 /* The entire webpage*/
 #wrapper {
     margin: 7.5 auto;
     width: inherit;
     /* TODO remove the minus here and fix the issue. */
-}
-
-/* Beige background UNUSED*/
-
-#dark {
-    background-color: blanchedalmond;
 }
 
 /* Separate Sections */
@@ -86,6 +78,15 @@ a:hover {
 
 }
 
+#feed {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    /* shrink-wrap vertically */
+    height: 2050px;
+    overflow-y: auto;
+}
+
 
 /* Everything about the Text */
 
@@ -98,14 +99,14 @@ h1 {
     font-family: "Philosopher";
     font-weight: 900;
     line-height: 0rem;
-    letter-spacing: 0rem;
+    letter-spacing: -0.125rem;
 }
 
 h2 {
     font-family: "Philosopher";
     font-weight: 900;
     font-size: 6rem;
-    line-height: 0;
+    line-height: 4.5rem;
 }
 
 h3 {
@@ -194,52 +195,80 @@ iframe {
     height: auto;
 }
 
-/* Image grid*/
-.image-container {
-    margin: 2em auto;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 4rem;
-
-}
-
-/* General Image settings*/
-img {
-    width: 50%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 2.5%;
-    margin-bottom: 2rem;
-}
-
-.im1 {
-    grid-column-start: 1;
-    grid-column-end: 3;
-    grid-row-start: 1;
-    grid-row-end: 3;
-}
 
 
+@media (max-width:1300px) {
+
+    /* CSS style sheet */
+    html {
+        /* Set the standard font settings*/
+        font-size: 1.25rem;
+    }
 
 
-
-
-@media (max-width:1200px) {
 
     /* The entire footer*/
     #foot-wrapper {
         width: inherit;
-
         display: block;
-
 
     }
 
     /* Left Group */
     #foot-left {
-        width: 50%;
+        width: 100%;
         align-content: center;
 
+    }
+
+    /* Left Group */
+    #foot-right {
+        width: 100%;
+        text-align: center;
+
+    }
+
+    /* Menu bar */
+    nav {
+        padding: 0.5rem 2.5rem;
+        display: block;
+        text-align: center;
+    }
+
+    /* hyperlinks in general*/
+    a {
+        font-size: 1.25rem;
+    }
+
+    /* menu hyperlinks*/
+    .menu {
+        margin-left: 2rem;
+    }
+
+    /* Everything about the Text */
+
+    main {
+        width: 80%;
+    }
+
+    h2 {
+        font-size: 4rem;
+        line-height: 3rem;
+    }
+
+    /* FEED > Landing */
+    #landing {
+        float: none;
+        width: 100%;
+    }
+
+    /* General Image settings*/
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 2.5%;
+        margin-bottom: 2rem;
     }
 }
 

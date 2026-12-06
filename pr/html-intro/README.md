@@ -2,15 +2,18 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://artcbranco.github.io/cart211/pr/html-intro)
-
-[View the Github repository](https://github.com/artCBranco/cart211)
-
-[View the Github Pages for the class Repository](https://artcbranco.github.io/cart211)
+ |HTML|Introduction to HTML|
+ |---------|-----------------------|
+ |[View Online](https://artcbranco.github.io/cart211/pr/html-intro)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/html-intro)
 
 ## Description
 
 This is a brief introduction to HTML code.
+
+## Screenshot
+
+ <img src="./assets/images/html-intro.gif" alt="Introduction to HTML" width="500"/>
+  
 
 ## Attribution
 
