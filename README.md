@@ -14,8 +14,8 @@ repository for CART-211 course at Concordia University.
 
 ## Description
 
-This repository accumulates **all HTML**
-**and CSS coding assignments** 
+This repository accumulates **all HTML**</br>
+**and CSS coding assignments** </br>
 for the course CART211.
 
 ### View other course repositories:
