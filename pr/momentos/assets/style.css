@@ -10,6 +10,43 @@ html {
     color: black;
 }
 
+/* Everything about the Text */
+h1 {
+    font-family: "Philosopher";
+    font-weight: 900;
+    line-height: 0rem;
+}
+
+h2 {
+    font-family: "Philosopher";
+    font-weight: 900;
+    font-size: 6rem;
+    line-height: 4.5rem;
+}
+
+h3 {
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+strong {
+    font-weight: 100;
+    font-size: 2.5rem;
+    line-height: 2.5rem;
+    margin: 1% auto;
+}
+
+p {
+    font-weight: 350;
+    font-size: 1rem;
+}
+
+small {
+    margin: 2% auto;
+    font-weight: 200;
+    font-size: 0.8rem;
+}
+
 /* The header (h1, nav)*/
 header {
     width: 100%;
@@ -24,6 +61,11 @@ nav {
     align-items: center;
     justify-content: space-between;
     background-color: antiquewhite;
+}
+
+nav .icon {
+    display: none;
+    color: black;
 }
 
 /* hyperlinks in general*/
@@ -76,48 +118,6 @@ section {
     padding-left: 5rem;
 }
 
-
-
-/* Everything about the Text */
-h1 {
-    font-family: "Philosopher";
-    font-weight: 900;
-    line-height: 0rem;
-
-}
-
-h2 {
-    font-family: "Philosopher";
-    font-weight: 900;
-    font-size: 6rem;
-    line-height: 4.5rem;
-}
-
-h3 {
-    font-weight: 600;
-    font-size: 1.5rem;
-}
-
-strong {
-    font-weight: 100;
-    font-size: 2.5rem;
-    line-height: 2.5rem;
-    margin: 1% auto;
-}
-
-p {
-    font-weight: 350;
-    font-size: 1rem;
-}
-
-small {
-    margin: 2% auto;
-    font-weight: 200;
-    font-size: 0.8rem;
-}
-
-
-
 /* FOOTER */
 footer {
     background-color: blanchedalmond;
@@ -126,6 +126,7 @@ footer {
     justify-content: space-between;
     align-items: center;
     text-align: center;
+    gap: 2rem;
 }
 
 /* Links for socials*/
@@ -133,7 +134,7 @@ footer {
     font-size: 2.5rem;
     margin: auto 2rem;
     margin-top: 1.75rem;
-    letter-spacing: 1rem;
+    letter-spacing: 0.5rem;
 }
 
 #foot-txt {
@@ -141,17 +142,6 @@ footer {
     min-width: 25%;
     text-align: left;
 }
-
-/* Right Group */
-#foot-right {
-    width: 30%;
-}
-
-/* Site Map Links*/
-.foot-a {
-    margin: 1.3rem;
-}
-
 
 /* Clickable Footer Logo*/
 #footer-logo {
@@ -161,59 +151,174 @@ footer {
     text-align: center;
 }
 
+/* Right Group */
+#sitemap {
+    width: 30%;
+    background-color: aquamarine;
+    display: flexbox;
+    justify-content: center;
 
-
-
-
-
-/* Images */
-
-/* Feed frame */
-iframe {
-    width: 100%;
-    height: auto;
 }
 
 /* General Image settings*/
 img {
     width: 50%;
-    height: 100%;
+    height: 900px;
     object-fit: cover;
     border-radius: 2.5%;
 }
 
+.img {
+    width: 100%;
+    max-height: 40rem;
+    object-fit: cover;
+    border-radius: 0.25rem;
+    box-shadow: -0.15rem 0.15rem 0.25rem grey;
+    margin-bottom: 2rem;
+    filter: grayscale(100%);
+}
+
+.img:hover {
+    filter: grayscale(0%);
+}
+
+/* Image grid*/
+.image-container {
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    width: 100%;
+    position: inherit;
+}
+
+@media (max-width:720px) {
+    nav .icon {
+        display: block;
+    }
+
+    nav .menu {
+        display: none;
+    }
+
+    #landing {
+        padding: 7rem 0;
+        width: 100%;
+    }
+
+    /* FOOTER */
+    footer {
+        background-color: blanchedalmond;
+        padding: 2rem 5rem;
+        display: block;
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+    }
+
+    #foot-txt {
+        max-width: 100%;
+
+    }
+
+    /* Clickable Footer Logo*/
+    #footer-logo {
+        font-size: 2.5rem;
+    }
+
+    /* Right Group */
+    #sitemap {
+        width: 100%;
+        background-color: aquamarine;
+        display: block;
+        justify-content: center;
+
+    }
+
+    /* Everything about the Text */
+    h2 {
+
+        font-size: 3rem;
+        line-height: 2.5rem;
+    }
+
+    h3 {
+
+        font-size: 1rem;
+    }
+
+    strong {
+
+        font-size: 1.5rem;
+        line-height: 1.5rem;
+
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    small {
+        font-size: 0.6rem;
+    }
+
+    /* Image grid*/
+    .image-container {
+        margin: 10% auto;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 30px;
+    }
+
+    .img {
+        max-height: 12rem;
+    }
+}
+
+/* Images */
+
+/* Feed frame
+ <iframe id="feed" src="feed.html" title="Feed"></iframe>
+iframe {
+    width: 100%;
+    height: auto;
+}*/
+
+
+
+/*
 @media (max-width:720px) {
 
-    /* CSS style sheet */
+    /* CSS style sheet 
     html {
-        /* Set the standard font settings*/
+        /* Set the standard font settings
         font-size: 1.25rem;
     }
 
 
 
-    /* The entire footer*/
+    /* The entire footer
     #foot-wrapper {
         width: inherit;
         display: block;
 
     }
 
-    /* Left Group */
+    /* Left Group 
     #foot-left {
         width: 100%;
         align-content: center;
 
     }
 
-    /* Left Group */
+    /* Left Group 
     #foot-right {
         width: 100%;
         text-align: center;
 
     }
 
-    /* FEED > Landing */
+    /* FEED > Landing 
     #landing {
 
         float: none;
@@ -221,24 +326,24 @@ img {
 
     }
 
-    /* Menu bar */
+    /* Menu bar 
     nav {
         padding: 0.5rem 2.5rem;
         display: block;
         text-align: center;
     }
 
-    /* hyperlinks in general*/
+    /* hyperlinks in general
     a {
         font-size: 1.25rem;
     }
 
-    /* menu hyperlinks*/
+    /* menu hyperlinks
     .menu {
         margin-left: 2rem;
     }
 
-    /* Everything about the Text */
+    /* Everything about the Text 
 
     main {
         width: 80%;
@@ -249,13 +354,13 @@ img {
         line-height: 3rem;
     }
 
-    /* FEED > Landing */
+    /* FEED > Landing 
     #landing {
         float: none;
         width: 100%;
     }
 
-    /* General Image settings*/
+    /* General Image settings
     img {
         width: 100%;
         height: 100%;
