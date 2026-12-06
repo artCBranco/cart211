@@ -47,75 +47,63 @@
             <a href="index.html">
                 <h1> Momentos</h1>
             </a>
+            <a class="menu" href="index.html">FEED</a>
             <div>
-                <a class="menu" href="index.html">FEED</a>
                 <a class="menu" href="statement.html">STATEMENT</a>
                 <a class="menu" href="about.html">ABOUT</a>
             </div>
         </nav>
     </header>
-
     <!-- MAIN PAGE -->
-    <div id="wrapper">
-        <main>
-            <!-- LANDING -->
-            <div class="section">
-                <div style="margin-bottom: 10rem;">
-                    <h2>Momentos</h2>
-                    <img src="assets/feed/img05.jpg" alt="Landing photo">
-                    <!-- Text -->
-                    <div id="landing">
-                        <strong>We reject Algorithms,</br>influencers or likes.</strong>
-                        <p>An ever-changing unfiltered, random collection of</br> user-made images meant to burst your
-                            bubble.
-                        </p>
-                    </div>
-                </div>
-                <!-- image-->
+    <main>
+        <!-- LANDING -->
+        <section>
+            <!-- image-->
+            <img style="float: right; height: 900px;" src="assets/feed/img05.jpg" alt="Landing photo">
+            <!-- Text -->
+            <div id="landing">
+                <h2>Momentos</h2>
+                <strong>We reject Algorithms, influencers or likes.</strong>
+                <p>An ever-changing unfiltered, random collection of user-made images meant to burst your bubble.</p>
             </div>
-            <hr>
+        </section>
+        <hr>
+        <!-- FEED -->
+        <section>
+            <!-- TODO IMAGE GRID GOES HERE -->
+            <iframe id="feed" src="feed.html" title="Feed"></iframe>
+        </section>
+    </main>
 
-            <!-- FEED -->
-            <div class="section">
-                <!-- TODO IMAGE GRID GOES HERE -->
-                <iframe id="feed" src="feed.html" title="Feed"></iframe>
+    <!-- FOOTER -->
+    <footer>
+        <p id="foot-txt">
+            This website is a static prototype created by Felipe
+            A. C. Branco for the <b>CART-211</b> “Creative Computing
+            and Network Culture” course of the Computational Arts
+            program at Concordia University.
+        </p>
+        <div>
+            <a id="footer-logo" href="index.html">
+                Momentos
+            </a>
+            </br>
+            <a href="https://artcbranco.carrd.co/"> <small>© artcbranco</small></a>
+            <div class="icon-wrapper">
+                <a href="https://www.behance.net/artcbranco" class="fa fa-behance"></a>
+                <a href="https://www.instagram.com/artcbranco/" class="fa fa-instagram"></a>
+                <a href="https://www.linkedin.com/in/artcbranco/" class="fa fa-linkedin"></a>
             </div>
-        </main>
+        </div>
 
-        <!-- FOOTER -->
-        <footer>
-            <div id="foot-wrapper">
-                <div id="foot-left">
-                    <p>This website is a static
-                        prototype created by Felipe A. C. Branco for the <b>CART-211</b> “Creative Computing and
-                        Network
-                        Culture” course of the
-                        Computational Arts program at Concordia University. </p>
-                </div>
+        <div id="foot-right">
+            <a class="foot-a" href="index.html">FEED</a>
 
-                <div id="foot-logo">
-                    <a href="index.html">
-                        <span id="footer-logo">Momentos</span>
-                    </a>
-                    </br>
-                    <a href="https://artcbranco.carrd.co/"> <small>© artcbranco.carrd.co</small></a>
-                    <div class="icon-wrapper">
-                        <a href="https://www.behance.net/artcbranco" class="fa fa-behance"></a>
-                        <a href="https://www.instagram.com/artcbranco/" class="fa fa-instagram"></a>
-                        <a href="https://www.linkedin.com/in/artcbranco/" class="fa fa-linkedin"></a>
-                    </div>
-                </div>
+            <a class="foot-a" href="statement.html">STATEMENT</a>
 
-                <div id="foot-right">
-                    <a class="foot-a" href="index.html">FEED</a>
-
-                    <a class="foot-a" href="statement.html">STATEMENT</a>
-
-                    <a class="foot-a" href="about.html">ABOUT</a>
-                </div>
-            </div>
-        </footer>
-    </div>
+            <a class="foot-a" href="about.html">ABOUT</a>
+        </div>
+    </footer>
 </body>
 
 </html>

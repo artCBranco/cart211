@@ -7,25 +7,19 @@ html {
     font-weight: 300;
     font-size: 1.5rem;
     text-align: left;
-}
-
-/* Colors of the entire Webpage*/
-body {
     color: black;
-    background-color: whitesmoke;
-    width: 100%;
 }
 
 /* The header (h1, nav)*/
-Header {
-    width: inherit;
+header {
+    width: 100%;
     position: fixed;
     top: 0;
 }
 
 /* Menu bar */
 nav {
-    padding: 0.5rem 7rem;
+    padding: 0 2rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -34,72 +28,62 @@ nav {
 
 /* hyperlinks in general*/
 a {
+    font-size: 1.25rem;
     text-decoration: none;
     color: black;
-    font-size: 1.25rem;
+}
+
+.menu {
+    padding: 0 2rem;
+    border-radius: 2rem;
+}
+
+.menu:hover {
+    background-color: aquamarine;
 }
 
 a:hover {
     color: indianred;
 }
 
-/* menu hyperlinks*/
-.menu {
-    margin-left: 4rem;
-}
-
-/* The entire webpage*/
-#wrapper {
-    margin: 7.5 auto;
-    width: inherit;
-    /* TODO remove the minus here and fix the issue. */
-}
-
 /* Separate Sections */
-.section {
-    width: inherit;
-    margin-top: 8rem;
-    margin-bottom: 4rem;
+section {
+    padding: 8rem 4rem 4rem;
+}
+
+.dark {
+    background-color: chocolate;
+    color: antiquewhite;
 }
 
 /* FEED > Landing */
 #landing {
-    width: inherit;
-    float: left;
-    width: 50%;
+    padding: 7rem 0;
+    width: 45%;
 }
 
-#chapeau {
+/* FEED > iframe feed.html */
+#feed {
+    display: block;
+    height: 980px;
+}
 
+/* STATEMENT > Landing */
+#chapeau {
     text-align: center;
     padding-top: 9rem;
     padding-bottom: 7.5rem;
     padding-left: 5rem;
-
 }
 
-#feed {
-    display: flex;
-    flex-direction: column;
-    align-self: flex-start;
-    /* shrink-wrap vertically */
-    height: 2050px;
-    overflow-y: auto;
-}
 
 
 /* Everything about the Text */
-
-main {
-    width: 90%;
-    margin: auto;
-}
-
 h1 {
     font-family: "Philosopher";
     font-weight: 900;
     line-height: 0rem;
-    letter-spacing: -0.125rem;
+
 }
 
 h2 {
@@ -110,15 +94,15 @@ h2 {
 }
 
 h3 {
-    font-size: 1.5rem;
     font-weight: 600;
+    font-size: 1.5rem;
 }
 
 strong {
-    margin: 1% auto;
-    font-size: 2.5rem;
     font-weight: 100;
+    font-size: 2.5rem;
     line-height: 2.5rem;
+    margin: 1% auto;
 }
 
 p {
@@ -128,6 +112,7 @@ p {
 
 small {
     margin: 2% auto;
+    font-weight: 200;
     font-size: 0.8rem;
 }
 
@@ -137,20 +122,24 @@ small {
 footer {
     background-color: blanchedalmond;
     padding: 2rem 5rem;
-}
-
-/* The entire footer*/
-#foot-wrapper {
-    width: inherit;
     display: inline-flex;
     justify-content: space-between;
     align-items: center;
+    text-align: center;
 }
 
-/* Left Group */
-#foot-left {
-    width: 60%;
-    display: block;
+/* Links for socials*/
+.icon-wrapper {
+    font-size: 2.5rem;
+    margin: auto 2rem;
+    margin-top: 1.75rem;
+    letter-spacing: 1rem;
+}
+
+#foot-txt {
+    max-width: 30%;
+    min-width: 25%;
+    text-align: left;
 }
 
 /* Right Group */
@@ -163,26 +152,16 @@ footer {
     margin: 1.3rem;
 }
 
-/* Center Group*/
-#foot-logo {
-    text-align: center;
-    margin: 2rem;
-}
 
 /* Clickable Footer Logo*/
 #footer-logo {
     font-family: "Philosopher";
     font-size: 4rem;
     font-weight: 900;
+    text-align: center;
 }
 
-/* Links for socials*/
-.icon-wrapper {
-    font-size: 2.5rem;
-    margin: auto 2rem;
-    margin-top: 1.75rem;
-    letter-spacing: 1rem;
-}
+
 
 
 
@@ -195,9 +174,15 @@ iframe {
     height: auto;
 }
 
+/* General Image settings*/
+img {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 2.5%;
+}
 
-
-@media (max-width:1300px) {
+@media (max-width:720px) {
 
     /* CSS style sheet */
     html {
@@ -225,6 +210,14 @@ iframe {
     #foot-right {
         width: 100%;
         text-align: center;
+
+    }
+
+    /* FEED > Landing */
+    #landing {
+
+        float: none;
+        width: 100%;
 
     }
 
