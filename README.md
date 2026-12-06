@@ -14,9 +14,9 @@ repository for CART-211 course at Concordia University.
 
 ## Description
 
-This repository accumulates **all HTML**<br>
-**and CSS coding assignments** <br>
-for the course CART211.
+This repository accumulates **all HTML and**<br>
+**CSS coding assignments** for the course CART-211.<br>
+
 
 ### View other course repositories:
 
@@ -33,24 +33,24 @@ for the course CART211.
 ---
 ### Prototypes:
 
+|CSS & GRIDS|Humans of New York|
+ |---------|-----------------------|
+ |[View Online](https://artcbranco.github.io/cart211/pr/human-nyc)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/human-nyc)
+  
+ <img src="./assets/images/human-nyc.gif" alt="Humans of New York" width="500"/>
+ 
+ |CSS|Ocean Vuong|
+ |---------|-----------------------|
+ |[View Online](https://artcbranco.github.io/cart211/pr/ocean-vuong)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/ocean-vuong)
+  
+ <img src="./assets/images/ocean-vuong.gif" alt="Ocean Vuong" width="500"/>
+
  |HTML|Introduction to HTML|
  |---------|-----------------------|
  |[View Online](https://artcbranco.github.io/cart211/pr/html-intro)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/html-intro)
   
  <img src="./assets/images/html-intro.gif" alt="Introduction to HTML" width="500"/>
   
- |CSS|Ocean Vuong|
- |---------|-----------------------|
- |[View Online](https://artcbranco.github.io/cart211/pr/ocean-vuong)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/ocean-vuong)
-  
- <img src="./assets/images/ocean-vuong.gif" alt="Ocean Vuong" width="500"/>
-  
- |CSS & GRIDS|Humans of New York|
- |---------|-----------------------|
- |[View Online](https://artcbranco.github.io/cart211/pr/human-nyc)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/human-nyc)
-  
- <img src="./assets/images/human-nyc.gif" alt="Humans of New York" width="500"/>
-
 ---
 
 ## About Felipe C. Branco
