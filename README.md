@@ -27,7 +27,7 @@ This repository accumulates **all HTML and**<br>
    
  |PROTOTYPE|Final :|Momentos|
  |---------|-----------------------|-----------------------------------|
- |[View Online](https://artcbranco.github.io/cart211/pr/momentos)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/momentos)|[Download the Presentation PDF](./assets/final_presentation.pdf)
+ |[View Online](https://artcbranco.github.io/cart211/pr/momentos)|[Read the code on Github](https://github.com/artCBranco/cart211/tree/main/pr/momentos)|[Download the Presentation PDF](./assets/presentation.zip)
   
    <img src="./assets/images/momentos.gif" alt="Momentos" width="500"/>
 ---
