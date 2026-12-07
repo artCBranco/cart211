@@ -165,7 +165,7 @@ footer {
 /* General Image settings*/
 img {
     width: 50%;
-    height: 900px;
+    height: 600px;
     object-fit: cover;
     border-radius: 2.5%;
 }
